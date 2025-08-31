@@ -137,6 +137,8 @@ This project is created for educational purposes as part of COT5930 coursework.
 
 ---
 
-**Created by**: Charlie Hieger  
+**Created by**: Duha Iqbal 
+**Z Number**: Z23713121
 **Course**: COT5930  
-**Date**: November 2022
+**Date**: 08/30/2025
+

@@ -2,7 +2,7 @@
 
 A location-based task management iOS app that helps you complete tasks by taking photos at specific locations. Built with Swift and UIKit.
 
-<img src="lab_task_squirrel.gif" width="400" alt="Lab Task Squirrel Demo" />
+<img src="lab_task_squirrel.gif" width="300" alt="Lab Task Squirrel Demo" />
 
 ## 📱 Features
 
